@@ -1,0 +1,15 @@
+[project]
+name = "nest-mini-assist"
+version = "0.0.1"
+description = "Asistente de voz local en español para el Google Nest Mini (H2C)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tools"]
