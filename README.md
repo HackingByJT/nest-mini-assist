@@ -51,7 +51,20 @@ python3 tools/check_device.py 192.168.1.50
 ```
 
 (sustituye la IP por la de tu Nest Mini; la herramienta solo lee el endpoint
-local de información del propio altavoz, no envía nada a internet).
+local de información del propio altavoz, no envía nada a internet). Añade
+`--json` para una salida legible por scripts, también en caso de error.
+
+La lista de firmwares compatibles e incompatibles vive en
+[data/firmware.json](data/firmware.json): si pruebas una versión nueva,
+abre un PR añadiéndola con su fuente.
+
+## Desarrollo
+
+```bash
+pip install "pytest>=7" && pytest -q
+```
+
+Los tests se ejecutan también en GitHub Actions en cada push y PR.
 
 ## Objetivo del proyecto
 

@@ -1,0 +1,16 @@
+{
+  "_comentario": "Compatibilidad de la ruta puente (Spoofoogle) por firmware de Cast. Ver docs/viabilidad.md. Para añadir un reporte, abre un PR con la versión y la fuente.",
+  "ultima_revision": "2026-12-14",
+  "compatibles": [
+    {
+      "version": "3.78.540761",
+      "fuente": "https://github.com/bskrobek/spoofoogle"
+    }
+  ],
+  "incompatibles_prefijos": [
+    {
+      "prefijo": "3.79.",
+      "fuente": "https://github.com/bskrobek/spoofoogle"
+    }
+  ]
+}
